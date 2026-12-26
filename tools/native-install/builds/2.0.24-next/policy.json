@@ -3,11 +3,11 @@
   "desktopVersion": "2.0.24-next",
   "exeSha256": "37b45397eec580d32c8be1355e2065e01a83fa4c946749cb1d0acefca94cf3d8",
   "originalSha256": "3bccf05a97aeb6bed3c3cc7ebe958533c0e6e4afa6c902d274776b572411aefa",
-  "patchedSha256": "0201a0501180d6bd4efc39e91e12f3918e99637f0b7c986c39b2856d01730934",
+  "patchedSha256": "68c6dcad091e0967c0cba261a10c80c48b6ed411cf424b7d79998e6feab5243a",
   "files": {
     "lib/main.js": "6d614a0f2c73b3fa3e998a11e9a9ac797f7a862f8128b6acedba587738b665cd",
     "lib/web-document-BjG9-N6z.js": "7549f48b2f95e13a996d57b931709d86dce44833f5abbb79e2af8f9172cc8ddf",
-    "lib/native-boot-carrier.mjs": "d3c78706665181665bed9626b0e89a33f93440acaca42713d460bf2f517af626"
+    "lib/native-boot-carrier.mjs": "a874fa89aaa947cfa16ebac0f6c996b5a317330aff63c0d4798c896084a48def"
   },
   "runtimeFiles": {
     "runtime/scene/brand.js": "9133132dba57f3eed887768752e41015b4286293f6f8b794cb1d49ce25a39475",
@@ -28,7 +28,9 @@
     "media/claude-code-poster.png": "8402c9b2a467593c33170c15cbbad029a38c9400772563b60a2c3628c63cba1a"
   },
   "packageVersions": [
-    "0.7.3"
+    "0.7.4"
   ],
-  "previousManagedSha256s": []
+  "previousManagedSha256s": [
+    "0201a0501180d6bd4efc39e91e12f3918e99637f0b7c986c39b2856d01730934"
+  ]
 }
